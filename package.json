@@ -64,7 +64,7 @@
     "lefthook": "2.2.4",
     "octokit": "5.0.5",
     "prettier": "3.10.1",
-    "sharp": "0.35.5",
+    "sharp": "0.35.6",
     "sharp-ico": "0.1.5",
     "typescript": "7.0.2"
   }
