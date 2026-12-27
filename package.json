@@ -60,7 +60,7 @@
     "@types/node": "26.6.12",
     "cheerio": "1.2.0",
     "emoji-js": "3.9.0",
-    "json-schema-to-typescript": "16.0.0",
+    "json-schema-to-typescript": "17.0.2",
     "lefthook": "2.3.3",
     "octokit": "5.0.7",
     "prettier": "3.10.3",
